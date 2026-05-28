@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Read(//opt/homebrew/**)",
+      "Read(//usr/bin/**)",
+      "Read(//usr/**)",
+      "Bash(export PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH)",
+      "Read(//Applications/**)",
+      "Bash(mdfind -name node)",
+      "Bash(ls /usr/local/Cellar/node*)",
+      "Bash(brew list:*)",
+      "Bash(nvm --version)",
+      "Bash(asdf which:*)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
